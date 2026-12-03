@@ -178,11 +178,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1793541163,
-        "narHash": "sha256-Thk/qZmsLSeqI0Rzs5bESujNVrRm15oA4reqLFo5lXw=",
+        "lastModified": 1796271873,
+        "narHash": "sha256-kq6JACE5qsfZodXwiE2n7E4A8AenyQKotJ9iiXzKVyw=",
         "ref": "master",
-        "rev": "1229ddabd580bd39fee2ba91584860a0acf5d4e2",
-        "revCount": 1,
+        "rev": "637fb7f9d020bfcf923f12a20de84a3bc4083267",
+        "revCount": 3,
         "type": "git",
         "url": "ssh://git@github.com/Kyure-A/dsh-config"
       },
